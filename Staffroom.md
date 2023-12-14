@@ -18,6 +18,8 @@ Besides, the Staffroom is also used as a storage area to contain all the items o
 
 The chests are labelled in both English and French for understanding purposes.
 
+The Staffroom also contains the "Teleportator 3000" that allows you to teleport to any area in Big Caverns.
+
 ## Trivia
 
 * The Staffroom was the first room built in Big Caverns v2.
